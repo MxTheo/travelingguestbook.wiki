@@ -35,9 +35,9 @@ We beschouwen een straatactiviteit als "werkend" wanneer:
 
 ---
 
-## Kenmerken van goede straatactiviteiten
+## Kenmerken van werkende straatactiviteiten
 
-### 1. 🎯 Praktijk (meest belangrijk)
+### 1. Praktijk (meest belangrijk)
 **Het gaat erom wat werkt. Experimenteer. Doe het!**
 
 - In **15 minuten uitproberen** leer je meer dan een uur zoeken naar de perfecte formulering
@@ -46,37 +46,34 @@ We beschouwen een straatactiviteit als "werkend" wanneer:
 - **Alleen door te doen** leer je wat werkt
 - **Je kunt het!**
 
-### 2. 💡 Duidelijkheid
+### 2. Duidelijkheid
 **Meteen duidelijk wat je van de voorbijganger vraagt**
 
 - Dit is lastig - zelfs AI weet niet wat duidelijk overkomt
-- **Vraag feedback**: "Hoe komt dit over?"
 - Los verwarring op door uit te proberen
-- **Persoonlijke voorkeur**: eerst uitproberen, dan pas feedback vragen
+- **Vraag feedback aan voorbijgangers**: "Hoe komt dit over?"
 - Van slechte ideeën uitproberen leer je ontzettend veel
 
-### 3. 🎪 Eenduidigheid
+### 3. Eenduidigheid
 **Doe één straatactiviteit tegelijk**
 
 - Je kunt wel meerdere activiteiten op een dag doen
 - Voorbijgangers hebben niet door dat je wisselt van activiteit
 - Mensen denken vaak dat je er "al de hele dag" staat
-- **Switch gerust** als de ene activiteit niet werkt
-- De enkeling die het wél doorheeft, is vaak onder de indruk
+- **Switch gerust en combineer**
 
-### 4. ⏱️ Afbakening
+### 4. Afbakening
 **Maak de interactie overzichtelijk**
 
-**Voorbeeld knuffel + vragen:**
+**Voorbeeld interactieafbakening:**
 - "Ik wil een knuffel. Wil je die geven?" → afgebakende interactie
-- "Mag ik er 5 korte vragen over stellen?" → verlengd het contact
 - **Realiseer je**: afgebakend = korter contact
 
 **Voorbeeld tijdsafbakening:**
 - "Ik wil oogcontact. Durf je ook 1 min?" → **werkt beter**
 - "Ik wil oogcontact. Hoe lang durf jij?" → minder respons
 
-### 5. 🙏 Een verzoek, geen aanbod
+### 5. Een verzoek, geen aanbod
 **Mensen willen liever helpen dan geholpen worden**
 
 **Vergelijk:**
@@ -96,7 +93,7 @@ Verzoek: "Wil je…?"
 - "Mag ik erbij komen zitten?" → toestemming vragen
 - "Wil je een mooi moment van afgelopen week voor mij tekenen?" → specifiek verzoek
 
-**⚠️ Waarschuwing:**
+**Waarschuwing:**
 - **Duidelijkheid gaat voor** elegantie
 - Onduidelijk "Ik wil… Wil…?" kan overkomen als verkoop/evangelisatie
 
@@ -104,13 +101,12 @@ Verzoek: "Wil je…?"
 
 ## Praktische tips: karton en borden
 
-### 📦 Waar haal ik karton vandaan?
+### Waar haal ik karton vandaan?
 
-**Wit karton vinden:**
-- 🏪 **Winkelstraten**: Winkels zetten vaak karton buiten (bijv. in Amersfoort)
-- 👀 **Houd je ogen open** voor onbedrukt, schoon wit karton
-- 🗑️ **Papieren containers** van buren (vraag wel eerst!)
-- 🔄 **Hergebruik** is koning
+**(Wit) karton vinden:**
+- **Winkelstraten**: Winkels zetten vaak karton buiten
+- **Papieren containers**
+- **Hergebruik** is koning
 
 ### ✍️ Hoe maak ik een goed bord?
 
