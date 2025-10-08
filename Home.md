@@ -33,7 +33,9 @@ We beschouwen een straatactiviteit als "werkend" wanneer:
 - Sta open voor wat er ook gebeurt, ook als er niemand op je afstapt
 - Blijf open om te veranderen en aan te passen
 
+
 ---
+
 
 ## Kenmerken van werkende straatactiviteiten
 
@@ -97,7 +99,9 @@ Verzoek: "Wil je…?"
 - **Duidelijkheid gaat voor** elegantie
 - Onduidelijk "Ik wil… Wil…?" kan overkomen als verkoop/evangelisatie
 
+
 ---
+
 
 ## Praktische tips: karton en borden
 
@@ -128,7 +132,9 @@ Verzoek: "Wil je…?"
 **Praktische tip:**
 - **Snijd borden op maat** voor je rugzak (ca. 45 × 26 cm)
 
+
 ---
+
 
 ## Gemeentelijke regels (APV)
 
@@ -155,7 +161,9 @@ Verzoek: "Wil je…?"
 - **Leg uit** waarvoor je het materiaal gebruikt
 - **Geen verborgen camera's**
 
+
 ---
+
 
 ## Hoe bijdragen aan deze wiki?
 
@@ -180,4 +188,4 @@ Verzoek: "Wil je…?"
 
 ---
 
-**💡 Deze wiki leeft - help mee hem beter te maken!**
+**Deze wiki leeft - help mee hem beter te maken!**
