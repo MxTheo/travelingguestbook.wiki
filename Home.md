@@ -108,7 +108,7 @@ Verzoek: "Wil je…?"
 - **Papieren containers**
 - **Hergebruik** is koning
 
-### ✍️ Hoe maak ik een goed bord?
+### Hoe zorg ik dat de tekst op mijn bord past?
 
 **Het raster systeem (4×2):**
 ```
@@ -117,76 +117,66 @@ Verzoek: "Wil je…?"
 ```
 
 **Stappenplan:**
-1. **📏 Meet de lange bovenkant** op
-2. **📍 Markeer 4 gelijke delen** aan de bovenkant
-3. **🔄 Herhaal** voor de onderkant (kan andere lengte hebben!)
-4. **📐 Meet de korte zijkant** op
-5. **📍 Markeer de helft** aan elke zijkant
-6. **📐 Verbind de punten** (boven-onder, links-rechts)
-7. **🔢 Deel tekens door 4** om te weten hoeveel per vak past
+1. **Meet de lange bovenkant** op
+2. **Markeer 4 gelijke delen** aan de bovenkant
+3. **Herhaal** voor de onderkant (kan andere lengte hebben!)
+4. **Meet de korte zijkant** op
+5. **Markeer de helft** aan elke zijkant
+6. **Verbind de punten** (boven-onder, links-rechts)
+7. **Deel aantal tekens, zowel de letters als de spaties door 4** om te weten hoeveel per vak past
 
-**Praktische tips:**
-- ✂️ **Snijd borden op maat** voor je rugzak (ca. 45 × 26 cm)
-- 🎨 **Experimenteer** met lettergroottes en opmaak
-- 💪 **Oefening baart kunst** - je eerste bord is altijd het lastigst
+**Praktische tip:**
+- **Snijd borden op maat** voor je rugzak (ca. 45 × 26 cm)
 
 ---
 
 ## Gemeentelijke regels (APV)
 
-### 🏛️ Binnen de regels blijven
+### Binnen de regels blijven
 
 **Basisprincipes:**
-- ✅ **Kleinschalig, spontaan en niet-commercieel**
-- ❌ **Niet overtuigen** - informeer, overtuig niet
-- ❌ **Geen structuren** zoals stands, tafels of kraampjes
-- 📝 **"Bergen" op straat** kan vergunningplichtig zijn
+- **Kleinschalig, spontaan en niet-commercieel**
+- **Niet overtuigen**
+- **Geen structuren** zoals stands, tafels of kraampjes. Dit heet bergen op straat. Dat kan vergunningplichtig zijn.
 
-### 🚔 Als handhaving langskomt
+### Als handhaving langskomt
 
 **Wat te zeggen:**
 - "Ik probeer van de publieke ruimte weer een ontmoetingsruimte te maken"
 - "Ik probeer zo in contact te komen met andere mensen op straat"
 - Wees open en transparant over je intenties
+- Zeg niet dat je van een organisatie bent
 
-**Wat niet te zeggen:**
-- ❌ "Ik ben van een organisatie" (tenzij dit waar is)
-- ❌ "Dit is een officieel evenement"
-
-### 📸 Privacy en AVG
+### Privacy en AVG
 
 **Foto's en video's:**
-- 🎥 **Vastleggen vereist expliciete toestemming**
-- 👥 **Vraag altijd toestemming** voor je filmt of fotografeert
-- 🗣️ **Leg uit** waarvoor je het materiaal gebruikt
-- ❌ **Geen verborgen camera's**
+- **Vastleggen vereist expliciete toestemming**
+- **Vraag altijd toestemming** voor je filmt of fotografeert
+- **Leg uit** waarvoor je het materiaal gebruikt
+- **Geen verborgen camera's**
 
 ---
 
 ## Hoe bijdragen aan deze wiki?
 
-### ✨ Iedereen kan meedoen!
+### Iedereen kan meedoen!
 
 **Je hebt twee opties:**
 
-#### 1. 📝 Direct bewerken (GitHub account nodig)
+#### 1. Direct bewerken (GitHub account nodig)
 1. Klik op "Edit" bovenaan een pagina
 2. Maak je verbeteringen
 3. Sla op - je wijzigingen zijn direct zichtbaar!
 
-#### 2. 📧 Stuur suggesties
+#### 2. Stuur suggesties
 - **Email je ideeën** naar [contactpersoon]
 - We verwerken je suggesties zo snel mogelijk
 
-### 🎯 Wat kun je bijdragen?
-- ✅ **Spelfouten verbeteren**
-- ✅ **Teksten duidelijker maken**
-- ✅ **Nieuwe voorbeelden toevoegen**
-- ✅ **Ervaringen delen**
-- ✅ **Nieuwe onderwerpen creëren**
-
-### 🌟 Deel je ervaringen!
-Heb je iets geleerd tijdens het doen van straatactiviteiten? Deel het hier! Jouw praktijkervaring is het meest waardevol.
+### Wat kun je bijdragen?
+- **Spelfouten verbeteren**
+- **Teksten duidelijker maken**
+- **Nieuwe voorbeelden toevoegen**
+- **Nieuwe onderwerpen creëren**
 
 ---
 
