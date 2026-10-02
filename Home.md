@@ -1,7 +1,7 @@
-# GitHub Wiki voor Menscellium
+# GitHub Wiki voor Bedanktvoorhetcontact
 
 ## Home
-Welkom bij de Menscellium Wiki! Deze wiki is van iedereen - je mag alle pagina's bewerken, verbeteren of nieuwe onderwerpen toevoegen.
+Welkom bij de Bedanktvoorhetcontact Wiki! Deze wiki is van iedereen - je mag alle pagina's bewerken, verbeteren of nieuwe onderwerpen toevoegen.
 
 ### Snelle navigatie
 - **[Wanneer werkt een straatactiviteit?](#)**
