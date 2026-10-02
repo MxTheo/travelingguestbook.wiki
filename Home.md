@@ -12,7 +12,8 @@ Welkom bij de Bedanktvoorhetcontact Wiki! Deze wiki is van iedereen - je mag all
 
 ---
 
-## Wanneer werkt een straatactiviteit?
+## Wanneer een straatactiviteit loslaten?
+
 
 ### Potentie herkennen
 Een straatactiviteit heeft potentie wanneer:
